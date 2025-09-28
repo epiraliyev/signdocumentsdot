@@ -1,0 +1,6 @@
+@PdfSigningService_HostAddress = http://localhost:5267
+
+GET {{PdfSigningService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
